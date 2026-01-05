@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- THEME VARIABLES ---------- */
+:root {
+  --bg-color: #f9fafb;
+  --card-bg: #ffffff;
+  --text-color: #1f2933;
+  --muted-text: #6b7280;
+  --border-color: #e5e7eb;
+  --accent-color: #2563eb;
+}
+
+body.dark {
+  --bg-color: #0f172a;
+  --card-bg: #020617;
+  --text-color: #e5e7eb;
+  --muted-text: #94a3b8;
+  --border-color: #1e293b;
+  --accent-color: #3b82f6;
+}
+
+/* ---------- BODY ---------- */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg-color);
+  font-family: "Segoe UI", sans-serif;
+  color: var(--text-color);
+}
+
+/* ---------- PLAYER ---------- */
+.player-container {
+  width: 350px;
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* ---------- THEME BUTTON ---------- */
+.theme-toggle {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+#themeBtn {
+  background: none;
+  border: 1px solid var(--border-color);
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--text-color);
+}
+
+/* ---------- SONG INFO ---------- */
+.song-info {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.song-info h2 {
+  font-size: 18px;
+}
+
+.song-info p {
+  color: var(--muted-text);
+  font-size: 14px;
+}
+
+/* ---------- PROGRESS ---------- */
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#progress {
+  flex: 1;
+}
+
+/* ---------- CONTROLS ---------- */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.controls button {
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-color);
+}
+
+/* ---------- VOLUME ---------- */
+.volume {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* ---------- PLAYLIST ---------- */
+.playlist h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.playlist ul {
+  list-style: none;
+}
+
+.playlist li {
+  padding: 8px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.playlist li.active {
+  font-weight: bold;
+  color: var(--accent-color);
+}

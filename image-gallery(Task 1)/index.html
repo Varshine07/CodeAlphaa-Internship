@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Image Gallery</h2>
+
+<!-- Filter Buttons -->
+<div class="filters">
+  <button onclick="filterImages('all')">All</button>
+  <button onclick="filterImages('nature')">Nature</button>
+  <button onclick="filterImages('city')">City</button>
+  <button onclick="filterImages('people')">People</button>
+</div>
+
+<!-- Gallery -->
+<div class="gallery">
+  <img src="https://picsum.photos/id/1015/400" class="image nature" onclick="openLightbox(0)">
+  <img src="https://picsum.photos/id/1011/400" class="image city" onclick="openLightbox(1)">
+  <img src="https://picsum.photos/id/1005/400" class="image people" onclick="openLightbox(2)">
+  <img src="https://picsum.photos/id/1025/400" class="image nature" onclick="openLightbox(3)">
+  <img src="https://picsum.photos/id/1031/400" class="image city" onclick="openLightbox(4)">
+  <img src="https://picsum.photos/id/1027/400" class="image people" onclick="openLightbox(5)">
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox">
+  <span class="close" onclick="closeLightbox()">×</span>
+  <button class="prev" onclick="changeImage(-1)">❮</button>
+  <img id="lightbox-img">
+  <button class="next" onclick="changeImage(1)">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
